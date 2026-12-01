@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Administration through records</title>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#435565"/></marker></defs><rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="62" text-anchor="middle" font-size="32" font-weight="bold">Administration through records</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#435565" stroke-width="3"/>
+<rect x="60" y="180" width="250" height="110" rx="8" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="185" y="245" text-anchor="middle" font-size="19" font-weight="bold">Received: 12 baskets</text>
+<rect x="355" y="180" width="250" height="110" rx="8" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="480" y="245" text-anchor="middle" font-size="21" font-weight="bold">Store / tablet</text>
+<rect x="650" y="180" width="250" height="110" rx="8" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="775" y="245" text-anchor="middle" font-size="21" font-weight="bold">Issued: 5 baskets</text>
+<line x1="310" y1="235" x2="352" y2="235" stroke="#435565" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="605" y1="235" x2="647" y2="235" stroke="#435565" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="480" y1="290" x2="480" y2="350" stroke="#435565" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="290" y="350" width="380" height="85" rx="8" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="480" y="402" text-anchor="middle" font-size="25" font-weight="bold">Balance: 7 baskets</text>
+<text x="480" y="510" text-anchor="middle" font-size="24" font-weight="normal">Fictional arithmetic model</text>
+</g></svg>

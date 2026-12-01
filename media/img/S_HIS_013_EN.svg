@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Hellenistic connections</title>
+<rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="60" text-anchor="middle" font-size="30" font-weight="bold">Hellenistic connections</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#435565" stroke-width="3"/>
+<line x1="260" y1="190" x2="700" y2="410" stroke="#607b88" stroke-width="3"/>
+<line x1="700" y1="190" x2="700" y2="410" stroke="#607b88" stroke-width="3"/>
+<line x1="260" y1="410" x2="700" y2="410" stroke="#607b88" stroke-width="3"/>
+<rect x="60" y="120" width="390" height="145" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255" y="170" text-anchor="middle" font-size="25" font-weight="bold">Alexandria</text>
+<text x="255" y="219" text-anchor="middle" font-size="19" font-weight="normal">Egypt</text>
+<rect x="510" y="120" width="390" height="145" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705" y="170" text-anchor="middle" font-size="25" font-weight="bold">Antioch</text>
+<text x="705" y="219" text-anchor="middle" font-size="19" font-weight="normal">Western Asia</text>
+<rect x="60" y="305" width="390" height="145" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255" y="355" text-anchor="middle" font-size="25" font-weight="bold">Ai Khanum</text>
+<text x="255" y="404" text-anchor="middle" font-size="19" font-weight="normal">Central Asia</text>
+<rect x="510" y="305" width="390" height="145" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705" y="355" text-anchor="middle" font-size="25" font-weight="bold">Exchange</text>
+<text x="705" y="404" text-anchor="middle" font-size="19" font-weight="normal">Languages, art, knowledge</text>
+<text x="480" y="535" text-anchor="middle" font-size="21" font-weight="normal">Schematic – not a geographical map</text>
+</g></svg>

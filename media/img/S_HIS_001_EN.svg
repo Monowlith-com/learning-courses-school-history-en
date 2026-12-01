@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Time and periods</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#555"/></marker></defs>
+<rect width="960" height="600" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#222">
+<text x="48" y="65" font-size="34" text-anchor="start" font-weight="bold">Time and periods</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#555" stroke-width="3"/>
+<line x1="100" y1="225" x2="880" y2="225" stroke="#555" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="120" y1="210" x2="120" y2="240" stroke="#555" stroke-width="3"/>
+<text x="120" y="190" font-size="23" text-anchor="middle" font-weight="normal">1890: Bridge</text>
+<line x1="350" y1="210" x2="350" y2="240" stroke="#555" stroke-width="3"/>
+<text x="350" y="190" font-size="23" text-anchor="middle" font-weight="normal">1910: School</text>
+<line x1="810" y1="210" x2="810" y2="240" stroke="#555" stroke-width="3"/>
+<text x="810" y="190" font-size="23" text-anchor="middle" font-weight="normal">1950: Station</text>
+<rect x="100" y="280" width="710" height="60" rx="5" fill="#f0eee6" stroke="#777" stroke-width="2"/>
+<line x1="810" y1="265" x2="810" y2="355" stroke="#555" stroke-width="3"/>
+<text x="120" y="318" font-size="25" text-anchor="start" font-weight="normal">Division A: transport</text>
+<rect x="100" y="385" width="710" height="60" rx="5" fill="#e4efec" stroke="#777" stroke-width="2"/>
+<line x1="350" y1="370" x2="350" y2="460" stroke="#555" stroke-width="3"/>
+<text x="380" y="423" font-size="25" text-anchor="start" font-weight="normal">Division B: school</text>
+<text x="480" y="535" font-size="25" text-anchor="middle" font-weight="normal">Boundaries depend on the question.</text>
+</g></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Knowledge network under the Abbasids</title>
+<rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="55" text-anchor="middle" font-size="30" font-weight="bold">Knowledge network under the Abbasids</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#71838d" stroke-width="3"/>
+<line x1="245" y1="180" x2="480" y2="300" stroke="#71838d" stroke-width="3"/>
+<line x1="715" y1="180" x2="480" y2="300" stroke="#71838d" stroke-width="3"/>
+<line x1="245" y1="285" x2="480" y2="300" stroke="#71838d" stroke-width="3"/>
+<line x1="480" y1="300" x2="245" y2="435" stroke="#71838d" stroke-width="3"/>
+<line x1="480" y1="300" x2="715" y2="435" stroke="#71838d" stroke-width="3"/>
+<rect x="65" y="125" width="360" height="85" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="245.0" y="174.5" text-anchor="middle" font-size="21" font-weight="normal">Greek and Persian texts</text>
+<rect x="535" y="125" width="360" height="85" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="715.0" y="174.5" text-anchor="middle" font-size="21" font-weight="normal">Multilingual scholars</text>
+<rect x="65" y="240" width="300" height="75" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="215.0" y="284.5" text-anchor="middle" font-size="21" font-weight="normal">Patronage and paper</text>
+<rect x="365" y="275" width="230" height="85" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="480.0" y="324.5" text-anchor="middle" font-size="18" font-weight="normal">Arabic scholarly texts</text>
+<rect x="65" y="390" width="360" height="90" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="245.0" y="442.0" text-anchor="middle" font-size="21" font-weight="normal">Commentary and research</text>
+<rect x="535" y="390" width="360" height="90" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="715.0" y="442.0" text-anchor="middle" font-size="21" font-weight="normal">Transmission to readers</text>
+<text x="480" y="565" text-anchor="middle" font-size="20" font-weight="normal">Schematic functions</text>
+</g></svg>

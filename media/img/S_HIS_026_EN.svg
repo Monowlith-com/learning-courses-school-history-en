@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Circulation of knowledge</title><desc>Write / examine; Printing shop; Booksellers / school; Read / read aloud; Costs, language, censorship</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#536a75"/></marker></defs><rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b"><text x="480" y="52" text-anchor="middle" font-size="30" font-weight="bold">Circulation of knowledge</text><line x1="48" y1="78" x2="912" y2="78" stroke="#71838d" stroke-width="3"/>
+<path d="M360 170 L600 170" fill="none" stroke="#536a75" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M735 205 L735 315" fill="none" stroke="#536a75" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M600 350 L360 350" fill="none" stroke="#536a75" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="90.0" y="135" width="270" height="70" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="225" y="177" text-anchor="middle" font-size="19">Write / examine</text>
+<rect x="600.0" y="135" width="270" height="70" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="735" y="177" text-anchor="middle" font-size="19">Printing shop</text>
+<rect x="600.0" y="315" width="270" height="70" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="735" y="357" text-anchor="middle" font-size="19">Booksellers / school</text>
+<rect x="90.0" y="315" width="270" height="70" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="225" y="357" text-anchor="middle" font-size="19">Read / read aloud</text>
+<text x="480" y="550" text-anchor="middle" font-size="21" font-weight="bold">Costs, language, censorship</text>
+</g></svg>

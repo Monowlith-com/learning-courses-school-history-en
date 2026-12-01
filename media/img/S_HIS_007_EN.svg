@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Two ways of obtaining food</title>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#435565"/></marker></defs><rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="62" text-anchor="middle" font-size="32" font-weight="bold">Two ways of obtaining food</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#435565" stroke-width="3"/>
+<rect x="60" y="145" width="390" height="290" rx="8" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255" y="200" text-anchor="middle" font-size="27" font-weight="bold">Hunting and gathering</text>
+<line x1="90" y1="225" x2="420" y2="225" stroke="#435565" stroke-width="3"/>
+<text x="255" y="280" text-anchor="middle" font-size="23" font-weight="normal">Wild plants and animals</text>
+<text x="255" y="340" text-anchor="middle" font-size="19" font-weight="normal">Mobility or longer stays</text>
+<rect x="510" y="145" width="390" height="290" rx="8" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705" y="200" text-anchor="middle" font-size="27" font-weight="bold">Agriculture</text>
+<line x1="540" y1="225" x2="870" y2="225" stroke="#435565" stroke-width="3"/>
+<text x="705" y="280" text-anchor="middle" font-size="23" font-weight="normal">Crops and livestock</text>
+<text x="705" y="340" text-anchor="middle" font-size="19" font-weight="normal">Stores and harvest risks</text>
+<text x="480" y="500" text-anchor="middle" font-size="23" font-weight="normal">Mixed economies are possible</text>
+</g></svg>

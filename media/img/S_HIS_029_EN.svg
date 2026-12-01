@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Perspectives on conquest</title><desc>Colonial interests; Indigenous alliances; Indigenous resistance; Colonial rule; Unequal power relations</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#536a75"/></marker></defs><rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b"><text x="480" y="52" text-anchor="middle" font-size="30" font-weight="bold">Perspectives on conquest</text><line x1="48" y1="78" x2="912" y2="78" stroke="#71838d" stroke-width="3"/>
+<path d="M170 220 L480 365" fill="none" stroke="#536a75" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M480 220 L480 365" fill="none" stroke="#536a75" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M790 220 L480 365" fill="none" stroke="#536a75" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="30.0" y="150" width="280" height="70" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="170" y="192" text-anchor="middle" font-size="19">Colonial interests</text>
+<rect x="340.0" y="150" width="280" height="70" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="480" y="192" text-anchor="middle" font-size="19">Indigenous alliances</text>
+<rect x="650.0" y="150" width="280" height="70" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="790" y="192" text-anchor="middle" font-size="19">Indigenous resistance</text>
+<rect x="315.0" y="365" width="330" height="70" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="480" y="407" text-anchor="middle" font-size="19">Colonial rule</text>
+<text x="480" y="550" text-anchor="middle" font-size="21" font-weight="bold">Unequal power relations</text>
+</g></svg>

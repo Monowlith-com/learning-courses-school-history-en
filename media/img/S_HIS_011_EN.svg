@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>The polis as a community</title>
+<rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="60" text-anchor="middle" font-size="30" font-weight="bold">The polis as a community</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#435565" stroke-width="3"/>
+<rect x="60" y="120" width="390" height="145" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255" y="170" text-anchor="middle" font-size="25" font-weight="bold">Town</text>
+<text x="255" y="219" text-anchor="middle" font-size="19" font-weight="normal">Agora, sanctuary</text>
+<rect x="510" y="120" width="390" height="145" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705" y="170" text-anchor="middle" font-size="25" font-weight="bold">Countryside</text>
+<text x="705" y="219" text-anchor="middle" font-size="19" font-weight="normal">Fields, villages</text>
+<rect x="60" y="305" width="390" height="145" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255" y="355" text-anchor="middle" font-size="25" font-weight="bold">Citizen body</text>
+<text x="255" y="404" text-anchor="middle" font-size="19" font-weight="normal">Political rights</text>
+<rect x="510" y="305" width="390" height="145" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705" y="355" text-anchor="middle" font-size="25" font-weight="bold">Other residents</text>
+<text x="705" y="404" text-anchor="middle" font-size="19" font-weight="normal">Work, trade</text>
+<text x="480" y="535" text-anchor="middle" font-size="21" font-weight="normal">Distinguish territory and political rights</text>
+</g></svg>

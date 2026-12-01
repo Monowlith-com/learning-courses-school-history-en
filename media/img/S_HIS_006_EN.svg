@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Human history – time periods</title>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#435565"/></marker></defs><rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="62" text-anchor="middle" font-size="32" font-weight="bold">Human history – time periods</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#435565" stroke-width="3"/>
+<rect x="65" y="180" width="250" height="160" rx="8" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="190" y="220" text-anchor="middle" font-size="16" font-weight="bold">About 300,000 years ago</text>
+<text x="190" y="266" text-anchor="middle" font-size="20" font-weight="normal">Homo sapiens in Africa</text>
+<line x1="315" y1="260" x2="363" y2="260" stroke="#435565" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="365" y="180" width="250" height="160" rx="8" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="490" y="220" text-anchor="middle" font-size="14" font-weight="bold">More than 60,000 years ago</text>
+<text x="490" y="266" text-anchor="middle" font-size="20" font-weight="normal">Early dispersals</text>
+<line x1="615" y1="260" x2="663" y2="260" stroke="#435565" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="665" y="180" width="250" height="160" rx="8" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="790" y="220" text-anchor="middle" font-size="15" font-weight="bold">Last roughly 60,000 years</text>
+<text x="790" y="266" text-anchor="middle" font-size="17" font-weight="normal">Further major dispersal</text>
+<line x1="120" y1="385" x2="840" y2="385" stroke="#435565" stroke-width="3" marker-end="url(#arr)"/>
+<text x="480" y="445" text-anchor="middle" font-size="24" font-weight="normal">Overlap and return journeys possible</text>
+</g></svg>

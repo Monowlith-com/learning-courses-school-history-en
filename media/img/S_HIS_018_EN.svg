@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Indian Ocean maritime trade</title>
+<rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="55" text-anchor="middle" font-size="30" font-weight="bold">Indian Ocean maritime trade</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#71838d" stroke-width="3"/>
+<line x1="235" y1="170" x2="725" y2="170" stroke="#71838d" stroke-width="3"/>
+<line x1="235" y1="170" x2="235" y2="420" stroke="#71838d" stroke-width="3"/>
+<line x1="725" y1="170" x2="725" y2="420" stroke="#71838d" stroke-width="3"/>
+<line x1="235" y1="420" x2="725" y2="420" stroke="#71838d" stroke-width="3"/>
+<line x1="235" y1="170" x2="725" y2="420" stroke="#71838d" stroke-width="3"/>
+<rect x="60" y="125" width="350" height="90" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="235.0" y="177.0" text-anchor="middle" font-size="21" font-weight="normal">South India and Sri Lanka</text>
+<rect x="550" y="125" width="350" height="90" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="725.0" y="177.0" text-anchor="middle" font-size="21" font-weight="normal">Sumatra / Srivijaya</text>
+<rect x="60" y="375" width="350" height="90" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="235.0" y="427.0" text-anchor="middle" font-size="21" font-weight="normal">Java</text>
+<rect x="550" y="375" width="350" height="90" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="725.0" y="427.0" text-anchor="middle" font-size="21" font-weight="normal">Other East Asian ports</text>
+<rect x="350" y="250" width="260" height="75" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="480.0" y="294.5" text-anchor="middle" font-size="21" font-weight="normal">Goods and ideas</text>
+<text x="480" y="510" text-anchor="middle" font-size="20" font-weight="normal">Monsoon: seasonal planning</text>
+<text x="480" y="565" text-anchor="middle" font-size="20" font-weight="normal">Network diagram – not a map</text>
+</g></svg>

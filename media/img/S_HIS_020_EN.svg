@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Four regional examples</title>
+<rect width="960" height="600" fill="white"/><g font-family="Arial, sans-serif" fill="#24313b">
+<text x="480" y="55" text-anchor="middle" font-size="30" font-weight="bold">Four regional examples</text>
+<line x1="48" y1="85" x2="912" y2="85" stroke="#71838d" stroke-width="3"/>
+<rect x="60" y="120" width="390" height="110" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255.0" y="182.0" text-anchor="middle" font-size="23" font-weight="normal">Mali: gold and salt</text>
+<rect x="510" y="120" width="390" height="110" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705.0" y="182.0" text-anchor="middle" font-size="23" font-weight="normal">Swahili: maritime trade</text>
+<rect x="60" y="260" width="390" height="110" rx="9" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255.0" y="322.0" text-anchor="middle" font-size="23" font-weight="normal">Maya: inscriptions</text>
+<rect x="510" y="260" width="390" height="110" rx="9" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705.0" y="322.0" text-anchor="middle" font-size="23" font-weight="normal">Andes: metalworking</text>
+<text x="480" y="455" text-anchor="middle" font-size="24" font-weight="bold">Trade  /  Government</text>
+<text x="480" y="565" text-anchor="middle" font-size="20" font-weight="normal">Comparison without claimed direct connection</text>
+</g></svg>

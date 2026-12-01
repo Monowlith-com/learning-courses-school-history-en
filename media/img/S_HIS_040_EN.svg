@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img"><title>Power and participation in the empire</title><desc>Emperor; Appoints chancellor; No confidence requirement; Reichstag and Federal Council; Participate in legislation; Reichstag: male suffrage; A legislature alone is not parliamentary government</desc><rect width="960" height="600" fill="#ffffff"/><g font-family="Arial, sans-serif">
+<text x="480" y="52" text-anchor="middle" font-size="30" font-weight="bold" fill="#24313b">Power and participation in the empire</text>
+<path d="M48 78H912" stroke="#71838d" stroke-width="3"/>
+<rect x="50" y="128" width="410" height="300" rx="10" fill="#e5f0ee" stroke="#71838d" stroke-width="2"/>
+<text x="255" y="177" text-anchor="middle" font-size="25" font-weight="bold" fill="#24313b">Emperor</text>
+<path d="M80 198H430" stroke="#71838d" stroke-width="1.5"/>
+<text x="255" y="265" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">Appoints chancellor</text>
+<text x="255" y="345" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">No confidence requirement</text>
+<rect x="500" y="128" width="410" height="300" rx="10" fill="#f3ebdc" stroke="#71838d" stroke-width="2"/>
+<text x="705" y="177" text-anchor="middle" font-size="23" font-weight="bold" fill="#24313b">Reichstag and Federal Council</text>
+<path d="M530 198H880" stroke="#71838d" stroke-width="1.5"/>
+<text x="705" y="265" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">Participate in legislation</text>
+<text x="705" y="345" text-anchor="middle" font-size="20" font-weight="normal" fill="#24313b">Reichstag: male suffrage</text>
+<text x="480" y="535" text-anchor="middle" font-size="21" font-weight="bold" fill="#24313b">A legislature alone is not parliamentary government</text>
+</g></svg>

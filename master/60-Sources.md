@@ -2,9 +2,9 @@
 document_id: school_history_en:sources
 series_id: school_history_en:_index
 series_part: 94
-document_version: 1.0.4
+document_version: 1.0.5
 created: '2026-11-27'
-updated: '2026-11-30'
+updated: '2026-12-03'
 title: Sources
 author: Stephan Kühn
 document_type: Course companion
@@ -1552,11 +1552,52 @@ This list records each exact web URL linked in the lessons once. Individual loca
 - [M7-L3](30-M07-L03.md) · Articles 1, 3, 6, 16; lines 19–38, 71–73 · Last accessed: 2026-11-26
 - [M16-L1](30-M16-L01.md) · Art. 1–6; lines 19–38: equality, sovereignty, legislation · Last accessed: 2026-11-27
 
+### bpb – Kongo: Konturen einer Flussbiografie
+
+[bpb – Kongo: Konturen einer Flussbiografie](https://www.bpb.de/shop/zeitschriften/apuz/wasser-2021/328635/kongo-konturen-einer-flussbiografie/)
+
+- [M9-L2](30-M09-L02.md) · 78–87: rubber, forced labour and change of colonial administration · Last accessed: 2026-11-29
+
+### Deutsches Historisches Museum – Die Kolonie Deutsch-Ostafrika
+
+[Deutsches Historisches Museum – Die Kolonie Deutsch-Ostafrika](https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/ostafrika)
+
+- [M9-L2](30-M09-L02.md) · 217–222: plantations, taxation and colonial economy · Last accessed: 2026-11-29
+
+### Deutsches Historisches Museum – Industrie und Wirtschaft
+
+[Deutsches Historisches Museum – Industrie und Wirtschaft](https://www.dhm.de/lemo/kapitel/ns-regime/wirtschaft)
+
+- [M11-L1](30-M11-L01.md) · 219, 232–239: employment policy, import dependence and substitutes · Last accessed: 2026-11-29
+
+### Deutsches Historisches Museum – Vierjahresplan
+
+[Deutsches Historisches Museum – Vierjahresplan](https://www.dhm.de/lemo/kapitel/ns-regime/industrie-und-wirtschaft/vierjahresplan)
+
+- [M11-L1](30-M11-L01.md) · 3–4, 212: preparation for war and limits on consumption · Last accessed: 2026-11-29
+
+### Deutsches Historisches Museum – Jugendopposition
+
+[Deutsches Historisches Museum – Jugendopposition](https://www.dhm.de/lemo/kapitel/ns-regime/widerstand-im-nationalsozialismus/jugendopposition)
+
+- [M11-L5](30-M11-L05.md) · youth dissent, cultural nonconformity and persecution · Last accessed: 2026-11-29
+
+### Stiftung Haus der Geschichte – Entnazifizierung
+
+[Stiftung Haus der Geschichte – Entnazifizierung](https://www.hdg.de/lemo/kapitel/nachkriegsjahre/entnazifizierung-und-antifaschismus/entnazifizierung.htm)
+
+- [M12-L1](30-M12-L01.md) · procedures and differences between occupation zones · Last accessed: 2026-11-29
+
+### Stiftung Haus der Geschichte – Stalin-Noten
+
+[Stiftung Haus der Geschichte – Stalin-Noten](https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/deutsche-frage/stalin-noten.html)
+
+- [M12-L3](30-M12-L03.md) · Soviet proposal, Western response and controversy · Last accessed: 2026-11-29
+
 ## Return to the course {#S3}
 
 - [Course overview](20-Overview.md)
 - [Study path](50-Study-Path.md)
-
 
 ## Introduction – source mapping {#S4}
 

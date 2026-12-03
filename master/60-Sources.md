@@ -2,7 +2,7 @@
 document_id: school_history_en:sources
 series_id: school_history_en:_index
 series_part: 94
-document_version: 1.0.5
+document_version: 1.0.6
 created: '2026-11-27'
 updated: '2026-12-03'
 title: Sources
@@ -1593,6 +1593,12 @@ This list records each exact web URL linked in the lessons once. Individual loca
 [Stiftung Haus der Geschichte – Stalin-Noten](https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-gruenderjahre/deutsche-frage/stalin-noten.html)
 
 - [M12-L3](30-M12-L03.md) · Soviet proposal, Western response and controversy · Last accessed: 2026-11-29
+
+### Schulministerium NRW – Zentralabitur 2027 – Geschichte
+
+[Schulministerium NRW – Zentralabitur 2027 – Geschichte](https://www.standardsicherung.schulministerium.nrw.de/system/files/media/document/file/geschichte_2027_gg.pdf)
+
+- [M18-L4](30-M18-L04.md) · pp. 1–3; task selection, duration, mandatory content and provisions for bilingual subject courses · Last accessed: 2026-12-03 · Content verified: 2026-12-03
 
 ## Return to the course {#S3}
 
